@@ -2,7 +2,6 @@ export const profile = {
   name: 'Pragyan Shah',
   initials: 'PS',
   role: 'Full-Stack Web & Embedded Developer',
-  availability: 'Open to Web / Full-Stack Development Internships',
   location: 'Palanpur, Gujarat, India',
   institution: 'Government Polytechnic, Palanpur (GTU)',
   phone: '+91 7016767368',
@@ -13,7 +12,7 @@ export const profile = {
   portfolioUrl: 'https://pragyan-portfolio-6ray.vercel.app/',
   resumeUrl: '/Pragyan_Shah_Resume.pdf',
   summary:
-    'Diploma (IT) student at Government Polytechnic, Palanpur, who builds and deploys complete web applications — from the database and secure login to live hosting. Built 3 projects, including an online store for a real electronics shop, and was part of a Top 10 team at BizThon 2026. Hands-on with React, Node.js, PostgreSQL and AI tools. Looking for a web / full-stack development internship.',
+    'Diploma (IT) student at Government Polytechnic, Palanpur, who builds and deploys complete web applications — from the database and secure login to live hosting. Built 3 projects, including an online store for a real electronics shop, and was part of a Top 10 team at BizThon 2026. Hands-on with React, Node.js, PostgreSQL, Three.js and AI tools.',
   metrics: [
     { label: 'Shipped Builds', value: '3 Projects' },
     { label: 'Diploma CPI', value: '7.79 / 10.0' },

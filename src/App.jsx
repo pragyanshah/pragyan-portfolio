@@ -187,11 +187,6 @@ export default function App() {
         <section className="hero-section">
           <div className="container hero-grid">
             <div className="hero-content">
-              <div className="status-pill">
-                <span className="status-dot" aria-hidden="true" />
-                <span>{profile.availability}</span>
-              </div>
-
               <h1 className="hero-title">
                 Hi, I&apos;m <span className="gradient-text">{profile.name}</span>
               </h1>
@@ -538,10 +533,10 @@ export default function App() {
                 <div>
                   <span className="section-kicker">Get in Touch</span>
                   <h2 className="section-title" style={{ marginBottom: '0.6rem' }}>
-                    Looking for a Web / Full-Stack Internship
+                    Let&apos;s Work Together
                   </h2>
                   <p className="contact-desc">
-                    Send a quick note below or reach out directly via email or phone for web, Three.js, or ESP32 opportunities.
+                    Send a quick note below or reach out directly via email or phone for web, Three.js, or ESP32 projects and collaborations.
                   </p>
 
                   <form className="contact-form" onSubmit={handleSendNote}>
