@@ -1,13 +1,12 @@
-# Pragyan Shah — Wuxia Ink & Jade Portfolio
+# Pragyan Shah — Developer Portfolio
 
-Interactive portfolio built with **React**, **Vite**, **Three.js**, a custom **WebGL GLSL horizon mist shader**, scroll/wind physics, and **Karplus-Strong synthesized Guzheng audio**, designed in a Chinese Guochao / Wuxia Ink & Jade vertical camera stage.
+Personal portfolio website for **Pragyan Shah** (Full-Stack Web, Interactive 3D & Embedded Systems Developer), built with **React**, **Vite**, and **Three.js**.
 
-## Features
-- **Sticky `100vh` Vertical Camera Stage:** Smoothly damped scroll camera shifting across 6 realms (`Sanctum`, `Lineage`, `Mastery`, `Artifacts`, `Honors`, `Contact`) with rotating top and bottom scroll rollers.
-- **3D Bagua Astrolabe & WebGL Mist:** Interactive Three.js Celestial Bagua Astrolabe (`src/components/CelestialAstrolabe3D.jsx`) paired with a procedural GLSL horizon mist shader (`src/components/WebGLMistShader.jsx`).
-- **Wind-Driven Canvas & Pendulum Slips:** Shared wind/jolt physics (`src/utils/windPhysics.js`) driving silhouette crane flocks, flowing Qi ribbons, wind-swept petals, and swaying hanging Mastery slips.
-- **3D Lacquer Folding Screen (`屏风`):** Showcases **RocketForge 3D**, **Rajshree Electronics**, and **Smart Attendance System** with deckle-edge parchment slips and full case-study modal dossiers.
-- **Cursor Graphics & Pentatonic Audio:** Diamond pointer tip, rotating Bagua reticle, Qi ribbon trail, click mandala bursts, and optional Web Audio pentatonic Guzheng chimes (`src/utils/wuxiaAudio.js`).
+## Highlights
+- Clean **Dark / Light** theme switcher with high-contrast typography (`Inter` + `Plus Jakarta Sans` + `JetBrains Mono`)
+- Lightweight interactive **Three.js** wireframe 3D core in the hero showcase
+- **Projects** showcase (**RocketForge 3D**, **Rajshree Electronics**, **Smart Attendance System**) with interactive **Case Study** modals, live demos, and GitHub links
+- Filterable **Technical Skills** matrix, **Education & Certifications**, one-click copy contact details, and downloadable Resume PDF
 
 ## Local Development
 
